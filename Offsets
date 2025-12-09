@@ -1,0 +1,14 @@
+Camera$$WorldToViewportPoint 0x1638dd4
+Camera$$get_main 0x163a384
+Component$$get_transform 0x167f570
+Transform$$get_position 0x1694170
+getTeamIndex 0x36adc0
+PlayerAdapter$$ctor 0x36b0e4
+get_LocalCharacter 0x51e46c
+GetUsername 0x77e684
+
+uintptr_t typinfoAddr = getBase("UnityFramework") + 0x46ed358;
+auto gameSystem = *(void **)((uint64_t)gameModuleInstance + 0x30);
+auto characters = *(monoList<void **> **)((uint64_t)gameSystem + 0xD0);
+void *player = *(void**)((uint64_t)character + 0x140);
+int health = *(int *)((uint64_t)character + 0x108);
